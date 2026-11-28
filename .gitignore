@@ -1,0 +1,67 @@
+# Secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+application-local.*
+application-*.local.*
+*.local
+*.local.*
+
+# Maven / Java build output
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+!/.mvn/wrapper/maven-wrapper.jar
+
+# Java tooling
+.apt_generated/
+.apt_generated_tests/
+.factorypath
+.springBeans
+.sts4-cache/
+.classpath
+.project
+.settings/
+
+# IDE and editor files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+/.run/
+HELP.md
+
+# Other build and dependency caches
+.gradle/
+node_modules/
+
+# Logs, temporary files, and crash dumps
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+*.bak
+hs_err_pid*
+replay_pid*
+
+# Local databases and generated data
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+
+# Operating system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/

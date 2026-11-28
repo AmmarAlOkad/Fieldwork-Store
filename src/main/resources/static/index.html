@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f4">
+  <meta name="description" content="منتجات يومية مختارة بعناية لتجعل تفاصيل الحياة أجمل.">
+  <title>فيلدوورك — منتجات يومية مختارة بعناية</title>
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <div class="announcement">منتجات مختارة بعناية لترافق يومك <span aria-hidden="true">✳</span></div>
+  <header class="site-header">
+    <a class="wordmark" href="#/shop" aria-label="الرئيسية">fieldwork<span>.</span></a>
+    <nav class="primary-nav" aria-label="القائمة الرئيسية">
+    <a href="#/shop" data-nav="shop">تسوّق</a>
+    <a href="#/orders" data-nav="orders" class="auth-nav hidden">الطلبات</a>
+    <a href="#/account" data-nav="account" class="auth-nav hidden">حسابي</a>
+    <a href="#/admin" data-nav="admin" class="admin-nav hidden">الإدارة</a>
+    </nav>
+    <div class="header-actions">
+      <a class="cart-link" href="#/cart" aria-label="سلة التسوق">
+        <span class="bag-icon" aria-hidden="true">▱</span><span>السلة</span><span id="cart-count" class="cart-count">٠</span>
+      </a>
+      <button id="auth-button" class="button button-dark button-small" type="button">تسجيل الدخول</button>
+      <button id="language-button" class="button button-outline button-small" type="button" data-action="language-toggle" aria-label="Switch language to English">English</button>
+    </div>
+  </header>
+  <main id="app" class="page-shell" tabindex="-1" aria-live="polite">
+    <div class="loading-state"><span class="spinner"></span><span>نجهّز لك المتجر…</span></div>
+  </main>
+  <footer class="site-footer">
+    <a class="wordmark wordmark-footer" href="#/shop">fieldwork<span>.</span></a>
+    <p>منتجات يومية مختارة بعناية.</p>
+    <span>© <span id="year"></span> Fieldwork Goods</span>
+  </footer>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <dialog id="dialog" class="app-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" data-action="close-dialog" aria-label="إغلاق النافذة">×</button>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
