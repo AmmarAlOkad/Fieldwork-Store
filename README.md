@@ -325,12 +325,3 @@ The access token may be expired or missing. Call `/auth/refresh` or log in again
 ### 403 Forbidden
 
 The account is authenticated but does not have the required `ADMIN` role or permission.
-
-## Security Notes
-
-- Never commit `.env`, JWT secrets, database passwords, or Stripe keys
-- Rotate every secret that was previously shared or committed
-- Use environment variables in production
-- Restrict CORS origins to trusted frontend domains
-- Use HTTPS and secure cookies in production
-- Keep Stripe live keys exclusively in the production secret manager
