@@ -1,6 +1,6 @@
 # Fieldwork Store
 
-A full-stack ecommerce storefront built with **Spring Boot 4**, **Spring Security**, **JPA**, **MySQL**, **Thymeleaf**, **Vanilla JavaScript**, and **Stripe**.
+A full-stack ecommerce storefront built with **Spring Boot 4**, **Spring Security**, **JPA**, **MySQL**, **Vanilla JavaScript**, and **Stripe**.
 
 The application includes a bilingual storefront, persistent shopping carts, JWT authentication, role-based administration, order history, and hosted Stripe Checkout.
 
